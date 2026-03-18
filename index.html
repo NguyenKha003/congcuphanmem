@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tech Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full z-10 top-0">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-green-600">Green Tech Hub</a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-green-600 transition">Home</a>
+                <a href="#solutions" class="hover:text-green-600 transition">Solutions</a>
+                <a href="#contact" class="hover:text-green-600 transition">Contact</a>
+            </nav>
+            <button class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section flex items-center justify-center text-center text-white bg-cover bg-center h-screen relative" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="relative z-10 px-6">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg text-green-300">Technology for a Greener Future</h1>
+            <p class="text-xl md:text-2xl mb-8 drop-shadow-md">Connecting innovative solutions to protect our environment.</p>
+            <a href="#solutions" class="px-8 py-3 bg-green-500 hover:bg-green-600 text-white rounded-full font-semibold transition shadow-lg text-lg">Explore Solutions</a>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-gray-800 mb-12">Our Solutions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" alt="Solar Energy" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-green-700">Solar Energy</h3>
+                        <p class="text-gray-600">Harnessing the power of the sun to provide clean, renewable energy for modern infrastructure.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80" alt="Waste Management" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-green-700">Waste Management</h3>
+                        <p class="text-gray-600">Smart recycling and processing technologies to minimize landfill impact and promote circular economy.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1558227691-41ea7cb94eb2?auto=format&fit=crop&w=800&q=80" alt="Smart Irrigation" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-green-700">Smart Irrigation</h3>
+                        <p class="text-gray-600">AI-driven water conservation systems ensuring optimal crop hydration with minimal waste.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-lg">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-8">Partner With Us</h2>
+            <form id="contactForm" class="bg-gray-50 p-8 rounded-xl shadow-md border border-gray-100">
+                <div class="mb-4">
+                    <label for="name" class="block text-gray-700 font-medium mb-2">Họ tên</label>
+                    <input type="text" id="name" name="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400" placeholder="Nhập họ tên...">
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                    <input type="email" id="email" name="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400" placeholder="Nhập email...">
+                    <span id="emailError" class="text-red-500 text-sm hidden mt-1">Định dạng email không hợp lệ.</span>
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-gray-700 font-medium mb-2">Lời nhắn</label>
+                    <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400" placeholder="Nhập lời nhắn..."></textarea>
+                </div>
+                <div id="formSuccess" class="hidden mb-4 p-3 bg-green-100 text-green-700 rounded-lg border border-green-200">
+                    Gửi thông tin thành công! Cảm ơn bạn.
+                </div>
+                <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">Gửi Liên Hệ</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-4">&copy; 2026 Green Tech Hub. All rights reserved.</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="text-gray-400 hover:text-white transition">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-white transition">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-white transition">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
